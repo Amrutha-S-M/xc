@@ -1,0 +1,52 @@
+Project Overview:
+
+This project analyzes over 366K Kickstarter crowdfunding projects to uncover key trends in success rates, funding amounts, categories, and geographies.
+The goal is to understand what factors lead to project success and to build interactive dashboards in Excel, Power BI, and Tableau supported by SQL-based data modeling.
+
+Project Workflow:
+1. Data Preparation & Cleaning
+- Converted epoch time into standard date format.
+- Created a Calendar Table (Year, Quarter, Month, Day).
+- Standardized goal amount to USD using fixed conversion rate.
+
+2. Data Modeling
+- Built relationships between project tables and calendar.
+- Used SQL for aggregations and filtering outcomes.
+
+3. Dashboard Creation
+- Excel Dashboard: Project distribution by category, goal, and outcomes.
+- Power BI Dashboard: Interactive visualizations with filters for category, goal range, and year.
+- Tableau Dashboard: Performance overview and top successful projects.
+
+Key Performance Indicators (KPIs):
+- Total number of projects by Outcome, Location, Category, and Year/Month.
+- Success metrics:
+    ~Amount raised
+    ~Number of backers
+    ~Average project duration
+- Top performing projects (based on amount raised & backers).
+- Success rate by category, year, and goal range.
+
+Key Insights:
+- Analyzed 366K crowdfunding projects with an overall success rate of 38%.
+- Product Design, Tabletop Games, and Music have the most project launches.
+- Technology, Video Games, and Documentary raised the highest total funding.
+- Los Angeles, New York, and London lead in number of projects.
+- Average successful project duration: 34 days.
+
+Recommendations:
+- Focus on categories with higher success potential (Technology, Design).
+- Strengthen marketing and backer engagement to boost funding.
+- Maintain shorter campaign durations (30–35 days) for higher success rates.
+- Expand in emerging geographies with growing backer bases.
+- Increase transparency — clear goals and budget details attract more backers.
+
+Conclusion:
+- Crowdfunding is a high-risk, high-reward domain. Success depends strongly on category selection, funding goals, and region.
+- By focusing on strategic categories, managing targets efficiently, and engaging the right audience, campaign success rates can be significantly improved.
+
+Tools & Technologies:
+1. Excel – Data analysis & dashboard
+2. Power BI – Interactive data visualization
+3. Tableau – Advanced analytics & insights
+4. MySQL – Data cleaning, transformations, and queries
